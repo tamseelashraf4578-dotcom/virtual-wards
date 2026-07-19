@@ -1,0 +1,9 @@
+{
+  "name": "virtual-wards",
+  "version": "1.0.0",
+  "description": "Virtual Wards — a clinical training simulator with an AI patient and AI instructor feedback.",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}

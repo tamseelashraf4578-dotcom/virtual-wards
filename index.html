@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Virtual Wards — Clinical Training Simulator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Persistent vitals monitor strip -- the signature element -->
+  <header class="monitor-strip">
+    <div class="monitor-brand">
+      <span class="monitor-brand-mark">◆</span> VIRTUAL&nbsp;WARDS
+    </div>
+    <div class="monitor-readout">
+      <svg class="ecg-trace" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true">
+        <polyline id="ecgLine" class="ecg-line" points="" />
+      </svg>
+      <div class="monitor-vitals">
+        <span id="vitalHR" class="vital-figure">HR <b>--</b></span>
+        <span id="vitalBP" class="vital-figure">BP <b>--/--</b></span>
+        <span id="vitalSpO2" class="vital-figure">SpO₂ <b>--%</b></span>
+      </div>
+    </div>
+    <div class="monitor-score">
+      SCORE <b id="scoreDisplay">0</b>
+    </div>
+  </header>
+
+  <main id="app" class="app-shell">
+    <!-- Screens are injected here by app.js -->
+  </main>
+
+  <footer class="site-footer">
+    Virtual Wards is a training simulator for health science students. Not for clinical use.
+  </footer>
+
+  <script src="episodes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
